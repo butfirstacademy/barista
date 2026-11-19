@@ -1,0 +1,20 @@
+{
+  "name": "le-100-arabica",
+  "interface": {
+    "displayName": "Le 100 % Arabica"
+  },
+  "plugins": [
+    {
+      "name": "barista-100-arabica",
+      "source": {
+        "source": "local",
+        "path": "./barista-100-arabica"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "name": "barista-100-arabica",
+  "version": "1.0.0",
+  "description": "Barista, l'assistant des élèves du C2H : écrire ses contenus et ses messages de vente avec la méthode du C2H, à partir de ses documents et de son plan sur Le 100 % Arabica.",
+  "author": {
+    "name": "But First Academy",
+    "url": "https://butfirstacademy.com"
+  },
+  "homepage": "https://arabica.butfirstacademy.com",
+  "interface": {
+    "displayName": "Barista · 100 % Arabica",
+    "shortDescription": "Tes contenus et tes messages avec la méthode du C2H",
+    "longDescription": "Barista connaît tes documents C2H, ton plan d'implémentation et le guide commercial du C2H. Il t'aide à écrire tes contenus (Attirer, Confiance, Vente, stories) et à répondre à tes prospectes (premier message, réponse, objection, relance, proposition).",
+    "developerName": "But First Academy",
+    "category": "Productivity",
+    "capabilities": [
+      "Read",
+      "Write"
+    ],
+    "websiteURL": "https://arabica.butfirstacademy.com",
+    "privacyPolicyURL": "https://arabica.butfirstacademy.com/tes-donnees",
+    "termsOfServiceURL": "https://arabica.butfirstacademy.com/tes-donnees",
+    "defaultPrompt": [
+      "Aide-moi à répondre à une prospecte",
+      "Crée-moi un contenu Attirer",
+      "Une story à partir de mon quotidien"
+    ],
+    "brandColor": "#A77359",
+    "logo": "./assets/logo.png",
+    "composerIcon": "./assets/icone.png"
+  },
+  "skills": "./skills",
+  "mcpServers": "./.mcp.json"
+}
