@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "barista-100-arabica",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Barista, l'assistant des élèves du C2H : écrire ses contenus et ses messages de vente avec la méthode du C2H, à partir de ses documents et de son plan sur Le 100 % Arabica.",
   "author": {
     "name": "But First Academy",

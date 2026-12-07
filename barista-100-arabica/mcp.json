@@ -3,17 +3,7 @@
   "mcpServers": {
     "le-100-arabica": {
       "type": "streamable-http",
-      "url": "https://arabica.butfirstacademy.com/barista/mcp",
-      "extensions": {
-        "com.openai": {
-          "auth": {
-            "type": "oauth",
-            "client": {
-              "mode": "dcr"
-            }
-          }
-        }
-      }
+      "url": "https://arabica.butfirstacademy.com/barista/mcp"
     }
   }
 }
