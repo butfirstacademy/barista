@@ -1,8 +1,8 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "barista-100-arabica",
-  "version": "1.0.1",
-  "description": "Barista, l'assistant des élèves du C2H : écrire ses contenus et ses messages de vente avec la méthode du C2H, à partir de ses documents et de son plan sur Le 100 % Arabica.",
+  "version": "1.0.2",
+  "description": "Roger le barista, l'assistant des élèves du C2H : écrire ses contenus et ses messages de vente avec la méthode du C2H, à partir de ses documents et de son plan sur Le 100 % Arabica.",
   "author": {
     "name": "But First Academy",
     "url": "https://butfirstacademy.com"
@@ -11,14 +11,14 @@
   "extensions": {
     "com.openai": {
       "interface": {
-        "displayName": "Barista · 100 % Arabica",
+        "displayName": "Roger le barista · 100 % Arabica",
         "shortDescription": "Tes contenus et tes messages avec la méthode du C2H",
-        "longDescription": "Barista connaît tes documents C2H, ton plan d'implémentation et le guide commercial du C2H. Il t'aide à écrire tes contenus (Attirer, Confiance, Vente, stories) et à répondre à tes prospectes (premier message, réponse, objection, relance, proposition).",
+        "longDescription": "Roger le barista connaît tes documents C2H, ton plan d'implémentation et le guide commercial du C2H. Il t'aide à écrire tes contenus (Attirer, Confiance, Vente, stories) et à répondre à tes prospectes (premier message, réponse, objection, relance, proposition).",
         "developerName": "But First Academy",
         "websiteURL": "https://arabica.butfirstacademy.com",
         "privacyPolicyURL": "https://arabica.butfirstacademy.com/tes-donnees",
         "termsOfServiceURL": "https://arabica.butfirstacademy.com/tes-donnees",
-        "defaultPrompt": "Barista, aide-moi à répondre à une prospecte.",
+        "defaultPrompt": "Roger le barista, aide-moi à répondre à une prospecte.",
         "brandColor": "#A77359",
         "logo": "./assets/logo.png",
         "composerIcon": "./assets/icone.png"
